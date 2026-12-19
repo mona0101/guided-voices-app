@@ -31,8 +31,10 @@ Many children with speech and language difficulties, including children with aut
 
 ## Demo
 
-<!-- To add the video: edit this file on GitHub and drag your video file here, replacing this line. -->
-_Demo video coming soon._
+
+
+https://github.com/user-attachments/assets/ad42e12d-8c38-42b1-8564-6a8311c6588c
+
 
 ## Features
 

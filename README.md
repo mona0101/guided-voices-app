@@ -97,11 +97,6 @@ Open it with **Expo Go** on your phone or with an emulator.
 - Sign-up and login screens are UI only; there is no real authentication yet.
 - The accuracy of speech-to-text and feedback on children's speech has not been formally evaluated.
 
-## Next steps
-
-- [ ] Evaluate speech-to-text accuracy on children's speech and the quality of the feedback
-- [ ] Per-user storage for recordings and chat history
-- [ ] Real authentication and a deployed backend
 
 ## Team
 

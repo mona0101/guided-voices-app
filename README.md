@@ -100,9 +100,4 @@ Open it with **Expo Go** on your phone or with an emulator.
 
 ## Team
 
-<sub>
-<b>Muna Dini</b>: Led the app's technical development in React Native and built its AI features, including the chatbot and a voice feature that helps children improve their pronunciation.<br>
-<b>Shahad Altarteer</b>: UI/UX design, visual theme and logo.<br>
-<b>Dana Alzahrani</b>: Azure setup and APIs, content and expert outreach (connected the team with a speech therapist and gathered reference material), and the Business Model Canvas.<br>
-<b>Jana Alzubaidi</b>: Contributed to shaping the project ideation and presentation.
-</sub>
+<sub>Muna Dini · Shahad Altarteer · Dana Alzahrani · Jana Alzubaidi</sub>

@@ -29,6 +29,11 @@ Many children with speech and language difficulties, including children with aut
 
 > **Status:** hackathon prototype. It runs locally (Expo app + Flask server) and is not deployed.
 
+## Demo
+
+<!-- To add the video: edit this file on GitHub and drag your video file here, replacing this line. -->
+_Demo video coming soon._
+
 ## Features
 
 | Feature | What it does |
